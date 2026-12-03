@@ -88,8 +88,8 @@
                         <div class="field">
                             <div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box deleted"></div><div class="diff-box deleted"></div>
                             <div class="diff-stats">
-                                <span class="added"> +367.7k</span>
-                                <span class="deleted"> -182.4k</span>
+                                <span class="added"> +376.8k</span>
+                                <span class="deleted"> -187.8k</span>
                             </div>
                             <span> </span>
                         </div>
@@ -136,7 +136,7 @@
                         <div class="field">
                             <div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box deleted"></div>
                             <div class="diff-stats">
-                                <span class="added"> +28.4k</span>
+                                <span class="added"> +28.5k</span>
                                 <span class="deleted"> -11.3k</span>
                             </div>
                             <span> </span>
@@ -144,7 +144,7 @@
                         <div class="field">
                             <div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box deleted"></div>
                             <div class="diff-stats">
-                                <span class="added"> +30.4k</span>
+                                <span class="added"> +30.5k</span>
                                 <span class="deleted"> -9.2k</span>
                             </div>
                             <span> </span>
@@ -161,7 +161,7 @@
                 </div>
             </section>
             <footer>
-                <span>Total: +2.2M / -1.2M · 19 repositories · 27 Nov 2026, 08:06:39 (Asia/Seoul)</span>
+                <span>Total: +2.2M / -1.2M · 19 repositories · 04 Dec 2026, 08:08:55 (Asia/Seoul)</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>

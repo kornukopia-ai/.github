@@ -88,16 +88,16 @@
                         <div class="field">
                             <div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box deleted"></div><div class="diff-box deleted"></div>
                             <div class="diff-stats">
-                                <span class="added"> +385.0k</span>
-                                <span class="deleted"> -198.7k</span>
+                                <span class="added"> +391.2k</span>
+                                <span class="deleted"> -207.4k</span>
                             </div>
                             <span> </span>
                         </div>
                         <div class="field">
                             <div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box deleted"></div><div class="diff-box deleted"></div>
                             <div class="diff-stats">
-                                <span class="added"> +275.5k</span>
-                                <span class="deleted"> -156.6k</span>
+                                <span class="added"> +277.0k</span>
+                                <span class="deleted"> -156.9k</span>
                             </div>
                             <span> </span>
                         </div>
@@ -112,32 +112,32 @@
                         <div class="field">
                             <div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box deleted"></div><div class="diff-box deleted"></div>
                             <div class="diff-stats">
-                                <span class="added"> +79.4k</span>
-                                <span class="deleted"> -41.3k</span>
-                            </div>
-                            <span> </span>
-                        </div>
-                        <div class="field">
-                            <div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box deleted"></div><div class="diff-box deleted"></div>
-                            <div class="diff-stats">
-                                <span class="added"> +64.6k</span>
-                                <span class="deleted"> -27.9k</span>
-                            </div>
-                            <span> </span>
-                        </div>
-                        <div class="field">
-                            <div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box deleted"></div><div class="diff-box deleted"></div>
-                            <div class="diff-stats">
-                                <span class="added"> +54.2k</span>
-                                <span class="deleted"> -24.1k</span>
+                                <span class="added"> +100.9k</span>
+                                <span class="deleted"> -58.9k</span>
                             </div>
                             <span> </span>
                         </div>
                         <div class="field">
                             <div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box deleted"></div>
                             <div class="diff-stats">
-                                <span class="added"> +30.9k</span>
-                                <span class="deleted"> -9.2k</span>
+                                <span class="added"> +66.4k</span>
+                                <span class="deleted"> -28.2k</span>
+                            </div>
+                            <span> </span>
+                        </div>
+                        <div class="field">
+                            <div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box deleted"></div><div class="diff-box deleted"></div>
+                            <div class="diff-stats">
+                                <span class="added"> +55.7k</span>
+                                <span class="deleted"> -25.4k</span>
+                            </div>
+                            <span> </span>
+                        </div>
+                        <div class="field">
+                            <div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box added"></div><div class="diff-box deleted"></div>
+                            <div class="diff-stats">
+                                <span class="added"> +31.6k</span>
+                                <span class="deleted"> -9.7k</span>
                             </div>
                             <span> </span>
                         </div>
@@ -161,7 +161,7 @@
                 </div>
             </section>
             <footer>
-                <span>Total: +2.6M / -1.2M · 19 repositories · 18 Dec 2026, 08:06:04 (Asia/Seoul)</span>
+                <span>Total: +2.6M / -1.2M · 20 repositories · 25 Dec 2026, 08:06:09 (Asia/Seoul)</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
